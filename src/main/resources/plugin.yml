@@ -1,0 +1,7 @@
+name: PiLib
+version: '1.3.0'
+main: pi6.f1xal.lib.PiLibPlugin
+api-version: '26.2'
+author: f1xal
+description: Общая библиотека Pi-плагинов
+load: STARTUP
